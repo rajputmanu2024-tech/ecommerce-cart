@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <h1>Our Products</h1>
+
+        <button onclick="Cart()">My Cart</button>
+
+    </div>
+
+    <!-- Search, Filter & Sort -->
+    <div class="controls">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="🔍 Search Products..."
+        >
+
+        <select id="category">
+            <option value="all">All Categories</option>
+        </select>
+
+        <select id="sort">
+            <option value="">Sort By</option>
+            <option value="low">Price: Low → High</option>
+            <option value="high">Price: High → Low</option>
+        </select>
+
+    </div>
+
+    <main id="products"></main>
+
+    <script src="script.js"></script>
+
+    <script>
+        function Cart() {
+            window.location.href = "cart.html";
+        }
+    </script>
+
+</body>
+</html>
